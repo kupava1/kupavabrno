@@ -1,6 +1,6 @@
 {
  "_zdroj": "Tabulka 'KUPAVA - Účast na akcích.xlsx' (sdílený disk Kupava) + události na facebook.com/KupavaBrno. Zrušené akce a soukromé akce se na web neuvádějí.",
- "_aktualizovano": "2026-11-10",
+ "_aktualizovano": "2026-12-07",
  "events": [
   {
    "date": "2023-03-25",
@@ -537,6 +537,17 @@
     "cs": "Moravské náměstí, Brno",
     "uk": "Моравська площа, Брно",
     "en": "Moravské náměstí, Brno"
+   }
+  },
+  {
+   "date": "2027-01-10",
+   "cs": "Koleda u sv. Josefa",
+   "uk": "Коляда в храмі св. Йосифа",
+   "en": "Carols at St Joseph’s Church",
+   "place": {
+    "cs": "kostel sv. Josefa, Brno",
+    "uk": "храм св. Йосифа, Брно",
+    "en": "St Joseph’s Church, Brno"
    }
   }
  ]
